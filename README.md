@@ -69,3 +69,4 @@ Save the stroke as a preset, then reload it on a new clip and retrack from the f
 Redgiant Vfx Spot Clone Tracker is an independent tool for Windows. Red Giant is a trademark of its respective owner; this project is not affiliated with or endorsed by that vendor.
 
 <!-- m:6c04d44b7a -->
+
